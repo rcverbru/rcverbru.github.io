@@ -1,5 +1,19 @@
 [
   {
+    "id": 21123202205,
+    "name": "Biking? Indoors? For real?",
+    "type": "VirtualRide",
+    "distance": 20059.8,
+    "moving_time": 2803,
+    "total_elevation_gain": 235,
+    "start_date_local": "2026-11-25T13:05:19Z",
+    "start_latlng": [
+      -11.635481,
+      166.952331
+    ],
+    "photo": "https://dgtzuqphqg23d.cloudfront.net/dBVjDb39v0ocpdfmoFNwmtLIC5fn3YcKIdOJ3WnMpOU-256x118.jpg"
+  },
+  {
     "id": 21088974726,
     "name": "Mark came back :)",
     "type": "RockClimbing",
@@ -181,20 +195,5 @@
       -93.338734
     ],
     "workout_type": null
-  },
-  {
-    "id": 20601844462,
-    "name": "Climbing the pockets 😎",
-    "type": "RockClimbing",
-    "distance": 359,
-    "moving_time": 368,
-    "total_elevation_gain": 0,
-    "start_date_local": "2026-10-15T16:53:23Z",
-    "start_latlng": [
-      44.99356,
-      -93.277625
-    ],
-    "workout_type": 28,
-    "photo": "https://dgtzuqphqg23d.cloudfront.net/Kj7bOQWSG40RWwQ5M8dBCSVQPY96AWyLnKcxyH8kf5A-192x256.jpg"
   }
 ]
