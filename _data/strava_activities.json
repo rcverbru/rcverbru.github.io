@@ -1,5 +1,19 @@
 [
   {
+    "id": 21196622789,
+    "name": "Day 2 electric boogaloo",
+    "type": "RockClimbing",
+    "distance": 2058.5,
+    "moving_time": 2126,
+    "total_elevation_gain": 0,
+    "start_date_local": "2026-12-01T17:21:54Z",
+    "start_latlng": [
+      44.993798,
+      -93.27732
+    ],
+    "workout_type": 28
+  },
+  {
     "id": 21183372173,
     "name": "Chillin... climbin... existin...",
     "type": "RockClimbing",
@@ -181,20 +195,5 @@
       -93.277573
     ],
     "workout_type": 28
-  },
-  {
-    "id": 20772176463,
-    "name": "You're welcome eden prairie. I stopped the tornados 😎",
-    "type": "Run",
-    "distance": 5398.5,
-    "moving_time": 2195,
-    "total_elevation_gain": 60.1,
-    "start_date_local": "2026-10-28T18:03:30Z",
-    "start_latlng": [
-      44.843319,
-      -93.421228
-    ],
-    "workout_type": null,
-    "photo": "https://dgtzuqphqg23d.cloudfront.net/493d8nz6N84iR5tbYKpFnR9RKb4-q_wrzyMCwRS4w5w-256x256.jpg"
   }
 ]
