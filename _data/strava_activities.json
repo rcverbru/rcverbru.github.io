@@ -1,5 +1,33 @@
 [
   {
+    "id": 21255024641,
+    "name": "Doing it again",
+    "type": "VirtualRide",
+    "distance": 10740.2,
+    "moving_time": 1661,
+    "total_elevation_gain": 80,
+    "start_date_local": "2026-12-06T16:29:13Z",
+    "start_latlng": [
+      -10.796277,
+      165.812694
+    ],
+    "photo": "https://dgtzuqphqg23d.cloudfront.net/WB3hzBqlRhH1ZhiZW7FCF1l2lgiS5Te_7j4kifbm6Wo-256x118.jpg"
+  },
+  {
+    "id": 21254519316,
+    "name": "Croissant? In France?",
+    "type": "VirtualRide",
+    "distance": 12617.2,
+    "moving_time": 1844,
+    "total_elevation_gain": 72,
+    "start_date_local": "2026-12-06T15:10:55Z",
+    "start_latlng": [
+      -21.714272,
+      166.155771
+    ],
+    "photo": "https://dgtzuqphqg23d.cloudfront.net/gTzmDRHHjCDDP3e8odVIfTRJ2bvkSWSpf8l3LRtKdtA-256x118.jpg"
+  },
+  {
     "id": 21244842173,
     "name": "Zwiftmas day 2",
     "type": "VirtualRide",
@@ -175,28 +203,5 @@
       -88.471709
     ],
     "photo": "https://dgtzuqphqg23d.cloudfront.net/ta8xvuCmmlnfPM1r6DRQkKERtpanqcvVOVGu43vivd4-256x192.jpg"
-  },
-  {
-    "id": 20967205736,
-    "name": "Mark is starting his mountain goat training arc",
-    "type": "RockClimbing",
-    "distance": 1405.1,
-    "moving_time": 6884,
-    "total_elevation_gain": 0,
-    "start_date_local": "2026-11-12T18:49:38Z",
-    "start_latlng": [],
-    "workout_type": 28,
-    "photo": "https://dgtzuqphqg23d.cloudfront.net/E0_I5QfOpxkxcqfW6L9Xj0Goq0AvC1osmvdMVkNKxwI-192x256.jpg"
-  },
-  {
-    "id": 20941098794,
-    "name": "My project is gonna be reset next week :(",
-    "type": "RockClimbing",
-    "distance": 1795.3,
-    "moving_time": 7437,
-    "total_elevation_gain": 0,
-    "start_date_local": "2026-11-10T18:27:06Z",
-    "start_latlng": [],
-    "workout_type": 28
   }
 ]
