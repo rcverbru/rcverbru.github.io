@@ -1,5 +1,33 @@
 [
   {
+    "id": 21267027783,
+    "name": "I have caught up 😎",
+    "type": "VirtualRide",
+    "distance": 9770.4,
+    "moving_time": 1719,
+    "total_elevation_gain": 139,
+    "start_date_local": "2026-12-07T18:28:22Z",
+    "start_latlng": [
+      37.539756,
+      -77.431908
+    ],
+    "photo": "https://dgtzuqphqg23d.cloudfront.net/Fyzvo_iyWg7twj6x5umKRplZ3B4YVdzJLVKMF0on1TA-256x118.jpg"
+  },
+  {
+    "id": 21266657649,
+    "name": "\"Just the warm-up\"",
+    "type": "VirtualRide",
+    "distance": 7242,
+    "moving_time": 1239,
+    "total_elevation_gain": 147,
+    "start_date_local": "2026-12-07T17:56:39Z",
+    "start_latlng": [
+      40.772132,
+      -73.976977
+    ],
+    "photo": "https://dgtzuqphqg23d.cloudfront.net/0wT9DjjSUsE8Hb6kdMReSeEJmqTnczrR8NFRPtsJC84-256x118.jpg"
+  },
+  {
     "id": 21255024641,
     "name": "Doing it again",
     "type": "VirtualRide",
@@ -174,34 +202,5 @@
       -93.27754
     ],
     "workout_type": 28
-  },
-  {
-    "id": 21002935962,
-    "name": "You know how it be... chillin and vibin 😎",
-    "type": "Ride",
-    "distance": 15117.4,
-    "moving_time": 4926,
-    "total_elevation_gain": 278.4,
-    "start_date_local": "2026-11-15T15:10:26Z",
-    "start_latlng": [
-      47.120638,
-      -88.577639
-    ],
-    "workout_type": null,
-    "photo": "https://d35tn3x5zm6xrc.cloudfront.net/Rv4q4gxtXNdoyxYBQGQRx6FdxKqznvEcCIpDho-mxQg/thumbnails/Rv4q4gxtXNdoyxYBQGQRx6FdxKqznvEcCIpDho-mxQg_600x600.jpg"
-  },
-  {
-    "id": 20988965683,
-    "name": "Pondering lagoons",
-    "type": "Hike",
-    "distance": 8263,
-    "moving_time": 6556,
-    "total_elevation_gain": 106.5,
-    "start_date_local": "2026-11-14T12:20:40Z",
-    "start_latlng": [
-      47.318837,
-      -88.471709
-    ],
-    "photo": "https://dgtzuqphqg23d.cloudfront.net/ta8xvuCmmlnfPM1r6DRQkKERtpanqcvVOVGu43vivd4-256x192.jpg"
   }
 ]
