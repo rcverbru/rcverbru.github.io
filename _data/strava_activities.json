@@ -1,5 +1,19 @@
 [
   {
+    "id": 21361739592,
+    "name": "Still no squirrels other than scotty...",
+    "type": "VirtualRide",
+    "distance": 10873.3,
+    "moving_time": 1573,
+    "total_elevation_gain": 92,
+    "start_date_local": "2026-12-15T21:35:30Z",
+    "start_latlng": [
+      -10.755299,
+      165.838504
+    ],
+    "photo": "https://dgtzuqphqg23d.cloudfront.net/Bod_l7OG2fkhJhPCrTCghha6ddvZh6fVC9Qd9AKY_lI-256x118.jpg"
+  },
+  {
     "id": 21360074519,
     "name": "THE CHALK CIRCLES?? WHAT COULD THEY MEAN??",
     "type": "RockClimbing",
@@ -194,17 +208,6 @@
       44.993798,
       -93.27732
     ],
-    "workout_type": 28
-  },
-  {
-    "id": 21183372173,
-    "name": "Chillin... climbin... existin...",
-    "type": "RockClimbing",
-    "distance": 707.9,
-    "moving_time": 4855,
-    "total_elevation_gain": 0,
-    "start_date_local": "2026-11-30T18:25:03Z",
-    "start_latlng": [],
     "workout_type": 28
   }
 ]
