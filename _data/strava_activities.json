@@ -1,5 +1,19 @@
 [
   {
+    "id": 21371778679,
+    "name": "Zwift - Neon Flats in Makuri Islands",
+    "type": "VirtualRide",
+    "distance": 14871.3,
+    "moving_time": 2018,
+    "total_elevation_gain": 72,
+    "start_date_local": "2026-12-16T17:41:21Z",
+    "start_latlng": [
+      -10.782531,
+      165.840362
+    ],
+    "photo": "https://dgtzuqphqg23d.cloudfront.net/yyysb-IeYXocv0UdMSLEP7nVmCKMGNRnr_EWIGHWSTE-256x118.jpg"
+  },
+  {
     "id": 21361739592,
     "name": "Still no squirrels other than scotty...",
     "type": "VirtualRide",
@@ -195,19 +209,5 @@
       166.972254
     ],
     "photo": "https://dgtzuqphqg23d.cloudfront.net/-vpN_7Rric2581F1ZK5buLo4fPQKRx6_MvQGFE2Jtpg-256x118.jpg"
-  },
-  {
-    "id": 21196622789,
-    "name": "Day 2 electric boogaloo",
-    "type": "RockClimbing",
-    "distance": 2058.5,
-    "moving_time": 2126,
-    "total_elevation_gain": 0,
-    "start_date_local": "2026-12-01T17:21:54Z",
-    "start_latlng": [
-      44.993798,
-      -93.27732
-    ],
-    "workout_type": 28
   }
 ]
