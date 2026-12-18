@@ -1,5 +1,19 @@
 [
   {
+    "id": 21384039511,
+    "name": "Bike o clock",
+    "type": "VirtualRide",
+    "distance": 13755.3,
+    "moving_time": 2440,
+    "total_elevation_gain": 261,
+    "start_date_local": "2026-12-17T21:01:23Z",
+    "start_latlng": [
+      53.988403,
+      -1.540258
+    ],
+    "photo": "https://dgtzuqphqg23d.cloudfront.net/IcAKoCCuDM8U7d61QX-eywAkyI_-Nujao50ViZYsoiA-256x118.jpg"
+  },
+  {
     "id": 21371778679,
     "name": "Not very zwift...",
     "type": "VirtualRide",
@@ -195,19 +209,5 @@
       -5.239576
     ],
     "photo": "https://dgtzuqphqg23d.cloudfront.net/r1yUzYMbS9Z-vCT2eOPVtPUb7OIj0SFJdrVfrr1Q3b4-256x118.jpg"
-  },
-  {
-    "id": 21241159686,
-    "name": "We back in business",
-    "type": "VirtualRide",
-    "distance": 19918.5,
-    "moving_time": 2492,
-    "total_elevation_gain": 32,
-    "start_date_local": "2026-12-05T12:48:11Z",
-    "start_latlng": [
-      -11.636713,
-      166.972254
-    ],
-    "photo": "https://dgtzuqphqg23d.cloudfront.net/-vpN_7Rric2581F1ZK5buLo4fPQKRx6_MvQGFE2Jtpg-256x118.jpg"
   }
 ]
