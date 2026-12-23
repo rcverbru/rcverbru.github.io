@@ -1,5 +1,19 @@
 [
   {
+    "id": 21437220805,
+    "name": "Classic project failing 😎",
+    "type": "RockClimbing",
+    "distance": 291,
+    "moving_time": 242,
+    "total_elevation_gain": 0,
+    "start_date_local": "2026-12-22T15:23:41Z",
+    "start_latlng": [
+      44.99348,
+      -93.277736
+    ],
+    "workout_type": 28
+  },
+  {
     "id": 21415963925,
     "name": "Long zooming...",
     "type": "VirtualRide",
@@ -195,19 +209,5 @@
       165.812694
     ],
     "photo": "https://dgtzuqphqg23d.cloudfront.net/WB3hzBqlRhH1ZhiZW7FCF1l2lgiS5Te_7j4kifbm6Wo-256x118.jpg"
-  },
-  {
-    "id": 21254519316,
-    "name": "Croissant? In France?",
-    "type": "VirtualRide",
-    "distance": 12617.2,
-    "moving_time": 1844,
-    "total_elevation_gain": 72,
-    "start_date_local": "2026-12-06T15:10:55Z",
-    "start_latlng": [
-      -21.714272,
-      166.155771
-    ],
-    "photo": "https://dgtzuqphqg23d.cloudfront.net/gTzmDRHHjCDDP3e8odVIfTRJ2bvkSWSpf8l3LRtKdtA-256x118.jpg"
   }
 ]
